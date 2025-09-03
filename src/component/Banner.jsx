@@ -5,6 +5,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 // import { Row, Col } from 'antd';
 import Title from 'antd/es/skeleton/Title';
+import { useNavigate } from "react-router-dom";
 
 function Banner({Title,secttile, dec1,dec2,img}) {
   const title1Ref = useRef(null);
@@ -13,7 +14,12 @@ function Banner({Title,secttile, dec1,dec2,img}) {
   const imageRef = useRef(null);
   const descRef = useRef(null);
   const buttonRef = useRef(null);
+  
+    const navigate = useNavigate();
 
+    const handleGoHome = () => {
+        navigate("/Shop"); // Redirects to Home page
+    };
   useEffect(() => {
     // Animate Blue Water with opacity and scale
     gsap.fromTo(
@@ -130,8 +136,8 @@ function Banner({Title,secttile, dec1,dec2,img}) {
           </p>
           <button
             ref={buttonRef}
-            className='mt-5 text-black text-base font-medium bg-white rounded-full px-6 py-3 hover:bg-gray-100 transition-all duration-300'
-          >
+            className='mt-5 text-black text-base font-medium bg-white rounded-full px-6 py-3 hover:bg-gray-100 transition-all duration-300 '
+onClick={handleGoHome}          >
             Shop Now
           </button>
         </div>

@@ -9,7 +9,9 @@ import { gsap } from 'gsap';
 import Card from './card'; // Your reusable prop-based Card component
 import img from '../images/products/img-product.png';
 
+
 function Crafted( {image,title,tagline,btn}) {
+
   const slidesRef = useRef([]);
 
   useEffect(() => {
@@ -75,8 +77,11 @@ function Crafted( {image,title,tagline,btn}) {
               <p className='text-[15px] font-outfit  text-white pt-[25px] pt-5 pb-5 text-white w-[480px]'>
                {tagline}
               </p>
-              <button className="bg-white font-syne w-fit p-3 font-thin rounded-full outline-none flex items-center justify-between gap-2 hover:bg-[linear-gradient(90deg,_rgba(67,170,214,1)_0%,_rgba(0,0,0,1)_100%)] hover:text-white transition-all duration-300">
-                <span className="font-medium hover:text-white">{btn}</span>
+              <button className="bg-white font-syne w-fit p-3 font-thin rounded-full outline-none flex items-center justify-between gap-2 hover:bg-[linear-gradient(90deg,_rgba(67,170,214,1)_0%,_rgba(0,0,0,1)_100%)] hover:text-white transition-all duration-300"
+                  >
+       
+                <span className="font-medium hover:text-white"
+                >{btn}</span>
                 <IoIosArrowRoundForward className="text-xl" />
               </button>
             </div>

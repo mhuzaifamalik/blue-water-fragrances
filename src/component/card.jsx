@@ -4,8 +4,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Row, Col } from 'antd';
 import { FaEye, FaRegHeart } from 'react-icons/fa';
 import { HiOutlineShoppingBag } from 'react-icons/hi';
+import { useNavigate } from "react-router-dom";
 // import img from '../images/products/img-product.png';
-
 gsap.registerPlugin(ScrollTrigger);
 
 function Card({img}) {
@@ -13,6 +13,11 @@ function Card({img}) {
   const heartRef = useRef(null);
   const eyeRef = useRef(null);
 
+ const navigate = useNavigate();
+
+  const handleGoHome = () => {
+    navigate("/product_description"); // Redirects to Home page
+  };
   // Scroll animation
   useEffect(() => {
     gsap.fromTo(
@@ -116,7 +121,7 @@ function Card({img}) {
                 </label>
               </div>
 
-              <button className="font-syns text-[18px] rounded-full w-full flex items-center justify-center gap-2 text-white bg-[linear-gradient(90deg,_rgba(67,170,214,1)_0%,_rgba(0,0,0,1)_100%)] h-[50px] transition-all duration-300 hover:shadow-lg hover:scale-105">
+              <button className="font-syns text-[18px] rounded-full w-full flex items-center justify-center gap-2 text-white bg-[linear-gradient(90deg,_rgba(67,170,214,1)_0%,_rgba(0,0,0,1)_100%)] h-[50px] transition-all duration-300 hover:shadow-lg hover:scale-105" onClick={handleGoHome}>
                 Add To Cart
                 <span>
                   <HiOutlineShoppingBag />

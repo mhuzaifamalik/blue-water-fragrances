@@ -12,13 +12,13 @@ import img6 from "../images/product-categor/6.png";
 import img7 from "../images/product-categor/7.png";
 
 const products = [
-  { name: "Samples", img: img1, link: "/category/samples" },
-  { name: "Shampoo/Body Wash", img: img2, link: "/category/shampoo-bodywash" },
-  { name: "Hand/Body Lotion", img: img3, link: "/category/hand-body-lotion" },
-  { name: "EDP Perfume Spray", img: img4, link: "/category/edp-perfume-spray" },
-  { name: "Fragrance Oils", img: img5, link: "/category/fragrance-oils" },
-  { name: "Dry Oil Perfume Spray", img: img6, link: "/category/dry-oil-perfume-spray" },
-  { name: "Perfume Roll-On", img: img7, link: "/category/perfume-roll-on" },
+  { name: "Samples", img: img1, link: "/Categrios" },
+  { name: "Shampoo/Body Wash", img: img2, link: "/Categrios" },
+  { name: "Hand/Body Lotion", img: img3, link: "/Categrios" },
+  { name: "EDP Perfume Spray", img: img4, link: "//Categrios" },
+  { name: "Fragrance Oils", img: img5, link: "/Categrios" },
+  { name: "Dry Oil Perfume Spray", img: img6, link: "/Categrios" },
+  { name: "Perfume Roll-On", img: img7, link: "/Categrios" },
 ];
 
 function Product() {
@@ -35,6 +35,11 @@ function Product() {
 
   return (
     <div className="bg-black py-8">
+
+        <h2 className="font-syne text-4xl text-center font-bold bg-[linear-gradient(90deg,_rgba(67,170,214,1)_60%,_rgba(0,0,0,1)_100%)] bg-clip-text text-transparent m-auto w-full max-w-[500px] leading-tight mb-10">
+                 Our Exclusive Collection of Body Care Products
+                </h2>
+             
       <ul className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-6 justify-items-center">
         {products.map((product, index) => (
           <li

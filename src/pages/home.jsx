@@ -15,6 +15,7 @@ function Home() {
     return (
         <>
             <Banner Title="Blue Water" secttile="Fragrances" dec1="Awaken Your Senses with Every Spritz" dec2="Dive into a world of timeless elegance and fresh sophistication. Discover our signature scents crafted to leave a lasting impression."   img={Img1} />
+         
             <Catgories />
             {/* <Collection /> */}
             <Crafted

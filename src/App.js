@@ -11,6 +11,12 @@ import Product_description from "./pages/productdecription";
 import Terms from "./pages/TermsConditions";
 import Privacy from "./pages/PrivacyPolicy";
 import Refund from "./pages/ReturnPolicy";
+import CheckOut from "./pages/CheckOut";
+import Cart from "./pages/cartItemsData";
+import ConfirmCheck from "./pages/ConfirmCheck";
+import Thankyou from "./pages/ThankYouPage";
+import Categrios from "./pages/Categrios";
+
 
 function App() {
   return (
@@ -22,6 +28,11 @@ function App() {
         <Route path="/Contact" element={<Contact />} />
         <Route path="/Shop" element={<Shop />} />
         <Route path="/product_description" element={<Product_description />} />
+        <Route path="/CheckOutn" element={<CheckOut />} />
+        <Route path="/Cart" element={<Cart />} />
+        <Route path="/Categrios" element={<Categrios />} />
+        <Route path="/Thankyou" element={<Thankyou />} />
+        <Route path="/ConfirmCheck" element={<ConfirmCheck />} />
         <Route path="/TermsConditions" element={<Terms />} />
         <Route path="/PrivacyPolicy" element={<Privacy />} />
         <Route path="/RefundPolicy" element={<Refund />} />

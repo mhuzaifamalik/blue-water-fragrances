@@ -32,7 +32,7 @@ function Header() {
             className="font-outfit flex items-center text-white hover:text-brandBlue transition-colors duration-200"
           >
             <MdEmail className="mr-2 text-lg" />
-            bluewaterfragrances@info.com
+         info@bluewaterfragrances.com
           </a>
 
           <a
@@ -48,7 +48,7 @@ function Header() {
             className="font-outfit flex items-center text-white hover:text-brandBlue transition-colors duration-200"
           >
             <MdPhone className="mr-2 text-lg" />
-            +1 123 456 7890
+            (774) 268-2232
           </a>
         </nav>
 
