@@ -7,20 +7,20 @@ import { FaStar } from "react-icons/fa";
 import { useNavigate } from "react-router-dom";
 function ProductDescription() {
     const [quantity, setQuantity] = useState(1);
- const navigate = useNavigate();
+    const navigate = useNavigate();
 
-  const handleGoHome = () => {
-    navigate("/Cart"); // Redirects to Home page
-  };
+    const handleGoHome = () => {
+        navigate("/Cart"); // Redirects to Home page
+    };
     const increase = () => setQuantity(quantity + 1);
     const decrease = () => setQuantity(quantity > 1 ? quantity - 1 : 1);
     return (
 
 
         <div className="bg-black min-h-screen">
-            <InnerBanner   secttile="2oz Dry Oil Body Spray Perfume Oil Fragrance Oil Cologne Oils 2oz 60ml
+            <InnerBanner secttile="2oz Dry Oil Body Spray Perfume Oil Fragrance Oil Cologne Oils 2oz 60ml
 
-" title="Dry Oil"/>
+" title="Dry Oil" />
             <section className="main-product-page pt-40 pb-40">
                 <div className="container mx-auto p-10">
                     <Row gutter={[16, 16]} justify="center" align="middle">

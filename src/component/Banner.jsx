@@ -7,19 +7,19 @@ import 'aos/dist/aos.css';
 import Title from 'antd/es/skeleton/Title';
 import { useNavigate } from "react-router-dom";
 
-function Banner({Title,secttile, dec1,dec2,img}) {
+function Banner({ Title, secttile, dec1, dec2, img }) {
   const title1Ref = useRef(null);
   const blueWaterRef = useRef(null); // Separate ref for Blue Water
   const fragrancesRef = useRef(null); // Separate ref for Fragrances
   const imageRef = useRef(null);
   const descRef = useRef(null);
   const buttonRef = useRef(null);
-  
-    const navigate = useNavigate();
 
-    const handleGoHome = () => {
-        navigate("/Shop"); // Redirects to Home page
-    };
+  const navigate = useNavigate();
+
+  const handleGoHome = () => {
+    navigate("/Shop"); // Redirects to Home page
+  };
   useEffect(() => {
     // Animate Blue Water with opacity and scale
     gsap.fromTo(
@@ -102,13 +102,13 @@ function Banner({Title,secttile, dec1,dec2,img}) {
           ref={blueWaterRef}
           className=" lose font-syne text-black font-bold text-9xl "
         >
-       {Title}
+          {Title}
         </h2>
         <h2
           ref={fragrancesRef}
           className="outlined-text font-syne text-black font-bold text-9xl leading-tight"
         >
-      {secttile}
+          {secttile}
         </h2>
       </div>
 
@@ -132,12 +132,12 @@ function Banner({Title,secttile, dec1,dec2,img}) {
             ref={descRef}
             className="text-base font-light leading-relaxed"
           >
-           {dec2}
+            {dec2}
           </p>
           <button
             ref={buttonRef}
             className='mt-5 text-black text-base font-medium bg-white rounded-full px-6 py-3 hover:bg-gray-100 transition-all duration-300 '
-onClick={handleGoHome}          >
+            onClick={handleGoHome}          >
             Shop Now
           </button>
         </div>
